@@ -1,0 +1,52 @@
+/* =========================
+   Editor-only Operator Mono
+   ========================= */
+
+/* 1) Italic tokens -> Operator Mono (slightly smaller so it matches the surrounding font) */
+.monaco-editor .mtki {
+  font-family: "Operator Mono Lig", "Operator Mono";
+
+  /* Don’t scale italics up; nudge down a touch instead */
+  font-size: 1.1em !important;
+  line-height: inherit !important;
+}
+
+/* If your theme marks operators with mtko, this is ideal. */
+.monaco-editor .mtko:not(.mtki) {
+  font-family: "Operator Mono Lig", "Operator Mono";
+  font-size: 1.1em !important;
+  line-height: inherit !important;
+}
+
+
+.monaco-editor .mtku {
+  font-family: "Operator Mono Lig","Operator Mono";
+  font-size: 1.1em !important;
+  line-height: inherit !important;
+  text-decoration: none !important;
+  /* cancel underline */
+  font-style: normal !important;
+  /* keep it non-italic if you want */
+}
+
+/* hide icon */
+.monaco-workbench .part.titlebar .window-appicon,
+.monaco-workbench .part.titlebar .codicon-menu,
+.titlebar-left .window-appicon,
+.window-appicon {
+  display: none !important;
+  visibility: hidden !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Additional selectors for different VS Code versions and themes  hide icon */
+.part.titlebar .menubar .menubar-menu-button:first-child,
+.part.titlebar .menubar-menu-button[aria-label*="Application"],
+.titlebar .window-controls-container .window-appicon,
+.monaco-workbench .part.titlebar>.titlebar-container>.titlebar-left>.window-appicon {
+  display: none !important;
+}
